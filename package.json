@@ -1,0 +1,23 @@
+{
+  "name": "devops-ci-cd-demo-1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webcreaterRam/devops-ci-cd-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/webcreaterRam/devops-ci-cd-demo/issues"
+  },
+  "homepage": "https://github.com/webcreaterRam/devops-ci-cd-demo#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
