@@ -1,6 +1,10 @@
 pipeline {
     agent any
 
+    tools {
+        nodejs "NodeJS"   // yeh wahi name hai jo tumne Global Tool Configuration mein diya hai
+    }
+
     stages {
         stage ('Checkout') {
             steps {
